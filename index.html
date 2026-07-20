@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KOALAND · Portail Sécurité V10</title>
+<title>KOALAND · Portail Sécurité V16</title>
 
 <style>
 :root{
@@ -247,11 +247,12 @@ body{height:100vh;font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe 
       <line x1="36" y1="30" x2="50" y2="30" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
     </svg>
     <h1>KOALAND</h1>
-    <p>PORTAIL SÉCURITÉ · V10</p>
+    <p>PORTAIL SÉCURITÉ · V16</p>
     <div class="lprofs">
       <div class="lp sel" onclick="selP(this,'admin')">🛡️<br><small>Admin</small></div>
       <div class="lp" onclick="selP(this,'dir')">👔<br><small>John NAISSE</small></div>
       <div class="lp" onclick="selP(this,'ref')">🔧<br><small>Loris</small></div>
+      <div class="lp" onclick="selP(this,'coord')">🗂️<br><small>Lucrezia</small></div>
     </div>
     <button class="lbtn" onclick="doLogin()">Accéder au portail →</button>
   </div>
@@ -278,7 +279,7 @@ body{height:100vh;font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe 
   <div class="nav" onclick="go('reponses','Réponses Loris')">💬 <span class="nl">Réponses Loris</span><span class="nbadge">8</span></div>
 
   <div class="slbl">Prévention</div>
-  <div class="nav" onclick="go('duerp','DUERP V10')">⚠️ <span class="nl">DUERP V10</span></div>
+  <div class="nav" onclick="go('duerp','DUERP V16')">⚠️ <span class="nl">DUERP V16</span></div>
   <div class="nav" onclick="go('scoring','Scoring')">📐 <span class="nl">Scoring priorités</span></div>
   <div class="nav" onclick="go('fiches','Fiches réflexe')">🚨 <span class="nl">Fiches réflexe</span></div>
   <div class="nav" onclick="go('validation','Validation Expert')">🔬 <span class="nl">Validation Expert</span><span class="nbadge" style="background:var(--orange);">3</span></div>
@@ -294,7 +295,7 @@ body{height:100vh;font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe 
       <div class="uav" id="uav">A</div>
       <div><div class="un" id="uname">Administrateur</div><div class="ur" id="urole">Accès complet</div></div>
     </div>
-    <div class="stag">SECURE · KOA-001 · V10</div>
+    <div class="stag">KOALAND Sécurité · Réf. KOA-001 · V16 · 20/07/2026</div>
   </div>
 </nav>
 
@@ -311,7 +312,7 @@ body{height:100vh;font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe 
 <!-- DASHBOARD -->
 <div class="pg on" id="pg-dash">
   <div class="ptitle">Vue d'ensemble</div>
-  <div class="psub">Mars 2026 · ERP Type PA 5e cat. · 299 pers. max · SECURE-2026-KOA-001</div>
+  <div class="psub">Consolidation du 20 juillet 2026 · ERP Type PA 5e cat. · 299 pers. max · Réf. KOA-SEC-2026-001</div>
   <div class="kgrid" id="kpis"></div>
   <div id="dash-alerts"></div>
   <div class="g2">
@@ -336,7 +337,7 @@ body{height:100vh;font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe 
   <div class="psub">Signaux réglementaires et points bloquants</div>
   <div class="tabs"><div class="tab on" onclick="stab(this,'alc')">🔴 Critiques (2)</div><div class="tab" onclick="stab(this,'ali')">🟠 Importantes (3)</div><div class="tab" onclick="stab(this,'aln')">ℹ️ Info (2)</div></div>
   <div class="tpane on" id="alc">
-    <div class="alert red"><div class="aic">🔴</div><div><div class="at">QUALICONSULT Q18 manquant · A01 · EN RETARD</div><div class="am">Rapport non reçu. Aucune attraction ne peut ouvrir. Relancer QUALICONSULT immédiatement.</div></div></div>
+    <div class="alert red"><div class="aic">🔴</div><div><div class="at">QUALICONSULT Q18 disponible · 16 non-conformités à solder · A01</div><div class="am">CT492708, RT492708 et compte rendu Q18 retrouvés. Obtenir les preuves de levée, les classer et programmer le recontrôle.</div></div></div>
     <div class="alert red"><div class="aic">🔴</div><div><div class="at">Anomalies Chaise Volante / Carrousel non levées</div><div class="am">PV COIGNOUX 11/02/2026. Budget 5 000 € HT. Priorité absolue avant ouverture.</div></div></div>
   </div>
   <div class="tpane" id="ali">
@@ -352,8 +353,8 @@ body{height:100vh;font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe 
 
 <!-- PLAN D'ACTION -->
 <div class="pg" id="pg-actions">
-  <div class="ptitle">Plan d'action — DUERP V10</div>
-  <div class="psub">24 actions · Pilotage mensuel · SECURE-2026-KOA-001</div>
+  <div class="ptitle">Plan d'action — DUERP V16</div>
+  <div class="psub">Actions historiques et actives · KOA-A72 retirée · Pilotage sur preuves · Réf. KOA-SEC-2026-001</div>
   <div class="g4" style="margin-bottom:16px;" id="act-kpis"></div>
   <input type="text" class="inp" placeholder="🔍 Rechercher…" oninput="filterActs(this.value)" style="margin-bottom:12px;">
   <div class="sec">Priorité 1 — Immédiat</div><div id="ap1"></div>
@@ -397,8 +398,8 @@ body{height:100vh;font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe 
 
 <!-- DUERP -->
 <div class="pg" id="pg-duerp">
-  <div class="ptitle">DUERP V10</div>
-  <div class="psub">Document Unique · SAS PARC KOALAND · Mars 2026 · Art. R.4121-1 CT</div>
+  <div class="ptitle">DUERP V16</div>
+  <div class="psub">Document Unique · SAS PARC KOALAND · Consolidation 20 juillet 2026 · Art. R.4121-1 CT</div>
   <div class="tabs">
     <div class="tab on" onclick="stab(this,'dut')">Unités de travail (8)</div>
     <div class="tab" onclick="stab(this,'dfam')">Familles de risques</div>
@@ -623,13 +624,21 @@ const PAL_PHOTO = 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw
 
 const ACTS = {
   p1:[
-    {id:'A01',t:'Rapport Q18 QUALICONSULT',z:'Manèges',r:'Consultant',e:'EN RETARD',st:'l',c:'c',s:98},
+    {id:'A01',t:'Q18 présent — lever les 16 NC, classer les preuves et programmer le recontrôle',z:'Électricité / Manèges',r:'John+Loris+Électricien',e:'Avant saison',st:'o',c:'c',s:98},
     {id:'A23',t:'Néons noirs snack — condamner ou remplacer',z:'Snack',r:'Loris',e:'IMMÉDIAT',st:'l',c:'c',s:97,ph:NEON_PHOTO},
     {id:'A24',t:'Combustibles sous armoire électrique',z:'Snack/Technique',r:'Loris',e:'IMMÉDIAT',st:'l',c:'c',s:96,ph:PAL_PHOTO},
     {id:'A02',t:'Lever anomalies Chaise Volante',z:'Attraction 1',r:'Loris/Prestataire',e:'Avant ouverture',st:'o',c:'c',s:88},
     {id:'A03',t:'Lever anomalies Carrousel',z:'Attraction 2',r:'Loris/Prestataire',e:'Avant ouverture',st:'o',c:'c',s:82},
     {id:'A04',t:'Vérification câblage armoires',z:'Local technique',r:'Électricien BR',e:'J+15',st:'o',c:'s',s:70},
     {id:'A05',t:'Habilitations électriques BR',z:'RH / Maintenance',r:'John NAISSE',e:'Avant embauche',st:'o',c:'s',s:65},
+    {id:'A63',t:'Coffret/prise industrielle extérieur — isoler et contrôler',z:'Extérieur',r:'Loris/Électricien',e:'24-48h',st:'o',c:'c',s:95},
+    {id:'A66',t:'Gaines/réseaux apparents — baliser et vérifier',z:'Zone terre',r:'Loris/Électricien',e:'24-48h',st:'o',c:'c',s:94},
+    {id:'A69',t:'Conducteurs vert/jaune non terminés — neutraliser',z:'Poteau ext.',r:'Loris/Électricien',e:'24-48h',st:'o',c:'c',s:93},
+    {id:'A73',t:'Tableau électrique principal — dégager',z:'Local technique',r:'Loris',e:'Immédiat',st:'o',c:'c',s:92},
+    {id:'A74',t:'Outils/conducteurs au sol — retirer + fiche fin d’intervention',z:'Chantier',r:'Loris/Entreprises',e:'Immédiat',st:'o',c:'c',s:91},
+    {id:'A44',t:'Enrouleur élec. près point d’eau — couper (19/05)',z:'Cour arrière',r:'Loris/Électricien',e:'24h',st:'o',c:'c',s:90},
+    {id:'A50',t:'Coffret élec. ouvert fils dénudés — sécuriser (19/05)',z:'Av. Madone',r:'Loris/Électricien',e:'Jour J',st:'o',c:'c',s:89},
+    {id:'A77',t:'Plan de prévention V3 — diffusion et signature entreprises',z:'Entreprises ext.',r:'Loris/Lucrezia MELE DEWITTE',e:'Immédiat',st:'o',c:'c',s:88},
   ],
   p2:[
     {id:'A06',t:'Rapports contrôle attractions',z:'4 manèges',r:'Consultant',e:'Avant saison',st:'o',c:'c',s:75},
@@ -637,6 +646,17 @@ const ACTS = {
     {id:'A08',t:'Procédure comptage visiteurs jauge 299',z:'Accueil',r:'Loris',e:'J+30',st:'p',c:'s',s:50},
     {id:'A09',t:'Inventaire EPI saisonniers — R-EPI',z:'RH Terrain',r:'Loris',e:'Avant embauche',st:'p',c:'s',s:48},
     {id:'A10',t:'Contrôle extincteurs — TOUFEU',z:'Site complet',r:'Prestataire',e:'J+45',st:'o',c:'s',s:55},
+    {id:'A62',t:'Zone Sport — fermeture public + réception travaux',z:'Zone Sport',r:'Direction/Installateur',e:'Avant ouv.',st:'o',c:'s',s:70},
+    {id:'A64',t:'Sous-face plateforme — fermer durablement',z:'Zone Sport',r:'Loris/Installateur',e:'7j',st:'o',c:'s',s:68},
+    {id:'A67',t:'Appuis/ancrages structure — contrôle installateur',z:'Zone Sport',r:'Installateur',e:'7j',st:'o',c:'s',s:66},
+    {id:'A68',t:'Extincteur manquant — reposer + contrôle postes',z:'Site',r:'Loris/Prestataire',e:'Immédiat',st:'o',c:'s',s:65},
+    {id:'A71',t:'Accès latéral bloqué + câbles au sol — interdire, supprimer ou protéger',z:'Circulations',r:'Loris/Entreprise',e:'7j',st:'o',c:'s',s:63},
+    {id:'A75',t:'Stockage produits/outils/extincteurs — réorganiser',z:'Atelier',r:'Loris/Lucrezia MELE DEWITTE',e:'7j',st:'o',c:'s',s:60},
+    {id:'A76',t:'Tyrolienne — UT + fiche d’usage (ouverte)',z:'Tyrolienne',r:'Loris/Consultant',e:'7j',st:'d',c:'s',s:58},
+    {id:'A45',t:'Câbles aériens toiture + bidon CLP — reprise (19/05)',z:'Annexe',r:'Loris/Électricien',e:'7j',st:'o',c:'s',s:56},
+    {id:'A56',t:'Plan d’évacuation Ercole — corrections (ERP, BAES)',z:'Site',r:'Loris',e:'30j',st:'p',c:'s',s:54},
+    {id:'A57',t:'Attestations en attente — signature',z:'Administratif',r:'John NAISSE',e:'7j',st:'p',c:'s',s:52},
+    {id:'A61',t:'Relance écrite Mairie de Menton (dossier ERP)',z:'Administratif',r:'John NAISSE',e:'7j',st:'p',c:'s',s:50},
   ],
   p3:[
     {id:'A11',t:'Session sécurité saisonniers',z:"Équipe",r:'Consultant+Loris',e:'Avant embauche',st:'o',c:'s',s:45},
@@ -649,6 +669,11 @@ const ACTS = {
     {id:'A18',t:'Référent sécurité saisonniers',z:'RH',r:'John NAISSE',e:'J+60',st:'o',c:'m',s:30},
     {id:'A19',t:'Protocole VHSS évaluation',z:'RH Direction',r:'Consultant',e:'J+90',st:'o',c:'m',s:20},
     {id:'A20',t:'Archivage preuves réfrigérateur+produits',z:'Snack',r:'Loris',e:'J+15',st:'p',c:'f',s:28},
+    {id:'A65',t:'Regard technique + réseaux — dégager/protéger/repérer',z:'Espaces verts',r:'Maintenance',e:'7j',st:'o',c:'m',s:40},
+    {id:'A70',t:'Arbres inclinés — évaluation + inspection après vent',z:'Espaces verts',r:'Direction/Arboriste',e:'30j',st:'p',c:'m',s:35},
+    {id:'A78',t:'Former Lucrezia MELE DEWITTE à l’interface + suivi des preuves',z:'Administratif',r:'Lucrezia MELE DEWITTE',e:'15j',st:'p',c:'m',s:30},
+    {id:'A58',t:'Exercice d’évacuation 2026',z:'Site',r:'Loris',e:'Avant ouv.',st:'p',c:'m',s:28},
+    {id:'A60',t:'Surveillance jauge 299 + devis caméra comptage',z:'Accueil',r:'John/Loris',e:'Continu',st:'p',c:'m',s:26},
   ]
 };
 
@@ -661,27 +686,29 @@ const UT=[
   {n:'UT1',t:'Accueil & Circulation',rs:[{c:'R-ACC01',t:'Chute visiteur',m:'Revêtement antidérapant',g:3,p:3,v:9,lv:'m'},{c:'R-ACC02',t:'Bousculade',m:'Barrières Vauban, jauge 299',g:4,p:3,v:12,lv:'s'}]},
   {n:'UT2',t:'Snack & Restauration',rs:[{c:'R-SNK01',t:'Intoxication alimentaire',m:'Réfrig. ≤4°C ✓',g:4,p:1,v:4,lv:'f'},{c:'R-SNK02',t:'Brûlure opérateur',m:'EPI cuisine',g:3,p:2,v:6,lv:'m'},{c:'R-SNK03',t:'Incendie néons/électrique',m:'A23 en cours — IMMÉDIAT',g:5,p:4,v:20,lv:'c'}]},
   {n:'UT3',t:'Stockage & Local technique',rs:[{c:'R-STK01',t:'Fissures plafond',m:'Surveillance 11/02/2026',g:4,p:3,v:12,lv:'s'},{c:'R-STK02',t:'Combustibles armoire élec',m:'A24 en cours — IMMÉDIAT',g:5,p:4,v:20,lv:'c'}]},
-  {n:'UT4',t:'Manèges & Attractions',rs:[{c:'R-MNG01',t:'Défaillance mécanique',m:'CEEV + Q18 manquant',g:5,p:4,v:20,lv:'c'},{c:'R-MNG02',t:'Electrocution/arc',m:'Habilitations BR requises',g:5,p:4,v:20,lv:'c'},{c:'R-MNG03',t:'Ejection passager',m:'Sangles + barrières',g:5,p:2,v:10,lv:'s'},{c:'R-MNG04',t:'Intervention sans LOTO',m:'Procédure affichée',g:5,p:3,v:15,lv:'c'}]},
+  {n:'UT4',t:'Manèges & Attractions',rs:[{c:'R-MNG01',t:'Défaillance mécanique',m:'CEEV + Q18 présent ; NC à lever',g:5,p:4,v:20,lv:'c'},{c:'R-MNG02',t:'Electrocution/arc',m:'Habilitations BR requises',g:5,p:4,v:20,lv:'c'},{c:'R-MNG03',t:'Ejection passager',m:'Sangles + barrières',g:5,p:2,v:10,lv:'s'},{c:'R-MNG04',t:'Intervention sans LOTO',m:'Procédure affichée',g:5,p:3,v:15,lv:'c'}]},
   {n:'UT5',t:'Prévention incendie ERP',rs:[{c:'R-INC01',t:'Départ de feu snack',m:'Extincteur CO2 TOUFEU',g:4,p:3,v:12,lv:'s'},{c:'R-INC02',t:'Panique évacuation',m:'Consignes + exercice',g:4,p:2,v:8,lv:'m'}]},
   {n:'UT6',t:'Risques thermiques',rs:[{c:'R-CLM01',t:'Coup de chaleur',m:'Protocole canicule',g:4,p:3,v:9,lv:'m'}]},
   {n:'UT7',t:'Risques psychosociaux & VHSS',rs:[{c:'R-PSY01',t:'Agression visiteur',m:'RI affiché, formation',g:3,p:3,v:9,lv:'m'},{c:'R-PSY02',t:'VHSS',m:'Sensibilisation DUERP',g:3,p:2,v:6,lv:'m'}]},
-  {n:'UT8',t:'Documents & Traçabilité',rs:[{c:'R-DOC01',t:'Rapport manège manquant',m:'Q18 QUALICONSULT',g:5,p:4,v:20,lv:'c'},{c:'R-DOC02',t:'Absence doc lors contrôle',m:'Bibliothèque complète',g:3,p:2,v:6,lv:'m'}]},
+  {n:'UT8',t:'Documents & Traçabilité',rs:[{c:'R-DOC01',t:'Preuves de levée électrique à compléter',m:'Q18 + CT disponibles ; recontrôle à tracer',g:5,p:4,v:20,lv:'c'},{c:'R-DOC02',t:'Absence doc lors contrôle',m:'Bibliothèque complète',g:3,p:2,v:6,lv:'m'}]},
+  {n:'UT8',t:'Tyrolienne (ouverte)',rs:[{c:'R-TYR01',t:'Chute de hauteur',m:'Harnais EN 361, casque, contrôle quotidien',g:5,p:2,v:10,lv:'s'},{c:'R-TYR02',t:'Défaillance équipement',m:'Inspection initiale + registre — à valider CEEV',g:5,p:2,v:10,lv:'s'},{c:'R-TYR03',t:'Gestion des mineurs',m:'Consigne opérateur, fiche d’usage',g:3,p:3,v:9,lv:'m'}]},
+  {n:'UT9',t:'Zone Sport (ex-B) — travaux',rs:[{c:'R-ZS01',t:'Coactivité entreprises',m:'Inspection commune ; plan avant travaux si interférences ; écrit selon R.4512-7',g:4,p:3,v:12,lv:'s'},{c:'R-ZS02',t:'Accès public en phase travaux',m:'Fermeture jusqu’à réception',g:4,p:3,v:12,lv:'s'},{c:'R-ZS03',t:'Points électriques extérieurs',m:'KOA-A63/A66/A69 — électricien',g:5,p:3,v:15,lv:'c'}]},
 ];
 
 const REPS=[
-  {id:'Q1',c:'c',q:'As-tu obtenu le rapport QUALICONSULT Q18 ?',ctx:'Sans ce rapport, aucune attraction ne peut ouvrir.'},
+  {id:'Q1',c:'c',q:'Peux-tu fournir les preuves de levée des 16 non-conformités et la date du recontrôle Q18 ?',ctx:'Les rapports du 13/04/2026 sont présents : CT492708, RT492708 et compte rendu Q18.'},
   {id:'Q2',c:'c',q:'Chaise Volante : interventions depuis PV COIGNOUX ?',ctx:'Défaut électrique moteur + usure bras de retenue.'},
   {id:'Q3',c:'c',q:'Carrousel : systèmes de retenue remis en conformité ?',ctx:'Jeu excessif sur 3 sièges.'},
   {id:'Q4',c:'s',q:'Quel prestataire santé au travail 2026 ?',ctx:'AMETRA 06 ou AIST 06.'},
-  {id:'Q5',c:'s',q:'Nombre de saisonniers et postes ?',ctx:'Information manquante DUERP V10.'},
+  {id:'Q5',c:'s',q:'Confirmer la liste nominative des saisonniers et leurs postes ?',ctx:'Base DUERP V16 : 12 personnes en pointe, dont 3 extras.'},
   {id:'Q6',c:'s',q:'Preuves clôtures réfrigérateur + produits archivées ?',ctx:'11/03/2026 — joindre photos.'},
   {id:'Q7',c:'n',q:'Horaires ouverture 2026 confirmés ?',ctx:'Matin, semaine, week-end ?'},
   {id:'Q8',c:'n',q:'Date session sensibilisation sécurité fixée ?',ctx:'Avant embauche saisonniers.'},
 ];
 
 const DOCS=[
-  {id:'D01',n:'DUERP V10',v:'V10',d:'Mars 2026',t:'Document Unique',cat:'duerp',ic:'📋',st:'d',desc:'8 UT, 10 familles, 40 risques, 22 actions + A23/A24.'},
-  {id:'D02',n:'Questionnaire DUERP Loris',v:'V10',d:'Mars 2026',t:'Questionnaire',cat:'duerp',ic:'📝',st:'p',desc:'8 questions en attente Loris CARDARELLI.'},
+  {id:'D01',n:'DUERP V16',v:'V16',d:'20 juillet 2026',t:'Document Unique',cat:'duerp',ic:'📋',st:'d',desc:'10 UT, risques réévalués, consolidation des visites du 19/05 et du 10/07/2026. KOA-A72 retirée ; accès bloqué intégré à KOA-A71.'},
+  {id:'D02',n:'Questionnaire DUERP Loris',v:'V13',d:'1er avril 2026',t:'Questionnaire',cat:'duerp',ic:'📝',st:'d',desc:'Retour reçu — intégré aux effectifs et unités de travail.'},
   {id:'D03',n:'Fiches Réflexe',v:'V4',d:'Mars 2026',t:'Fiche opérationnelle',cat:'sec',ic:'🚨',st:'d',desc:'P.A.S., Incendie, Canicule, LOTO.'},
   {id:'D04',n:'Check-list Terrain',v:'V4',d:'Mars 2026',t:'Checklist quotidienne',cat:'sec',ic:'✅',st:'d',desc:'26 points, 6 sections. Décret 2008-1458.'},
   {id:'D05',n:'Consignes Évacuation',v:'V1 maquette',d:'Mars 2026',t:'Affichage ERP',cat:'sec',ic:'🔥',st:'p',desc:'À valider par John NAISSE.'},
@@ -689,11 +716,18 @@ const DOCS=[
   {id:'D07',n:'Règlement Intérieur',v:'V1',d:'Mars 2026',t:'Réglementaire',cat:'reg',ic:'⚖️',st:'d',desc:'Prestataires & forains.'},
   {id:'D08',n:'Permis Feu',v:'V1',d:'Mars 2026',t:'Formulaire',cat:'reg',ic:'🔥',st:'d',desc:'Conservation 5 ans.'},
   {id:'D09',n:'Rapport Synthèse Manèges KOA-104',v:'V1',d:'19/02/2026',t:'Rapport audit',cat:'sec',ic:'🎡',st:'d',desc:'4 attractions. Budget 5 000 € HT.'},
-  {id:'D10',n:'CERFA 13824-04',v:'V3',d:'Mars 2026',t:'Formulaire ERP',cat:'reg',ic:'📄',st:'d',desc:'Prêt à signer John NAISSE.'},
+  {id:'D10',n:'CERFA 13824-04',v:'V3 + compléments',d:'Juin 2026',t:'Formulaire ERP',cat:'reg',ic:'📄',st:'p',desc:'Dossier initial déposé. Compléments d’accessibilité demandés le 08/06/2026 ; aucune preuve de clôture ou décision finale dans les pièces contrôlées.'},
   {id:'D11',n:'Notice Accessibilité',v:'V2',d:'Mars 2026',t:'Notice',cat:'reg',ic:'♿',st:'d',desc:'Dérogation AOT art.6.1.'},
   {id:'D12',n:'PV CEEV COIGNOUX',v:'V1',d:'11/02/2026',t:'Rapport contrôle',cat:'sec',ic:'🔍',st:'p',desc:'Réserves Chaise Volante + Carrousel.'},
   {id:'D13',n:'Contrat TOUFEU Extincteurs',v:'En cours',d:'2026',t:'Contrat',cat:'reg',ic:'🧯',st:'p',desc:'Maintenance extincteurs.'},
   {id:'D14',n:'Convention AOT n°409/25',v:'Active',d:'2025',t:'Document juridique',cat:'reg',ic:'🏛️',st:'d',desc:'Autorisation 10 ans. Mairie de Menton.'},
+  {id:'D20',n:'Compte rendu visite 10/07/2026',v:'V2 consolidée',d:'20 juillet 2026',t:'Compte rendu',cat:'sec',ic:'📸',st:'d',desc:'13 constats photographiques retenus : 3 critiques, 7 significatifs et 3 modérés. Plan d’action actif sans KOA-A72.'},
+  {id:'D21',n:'Plan de prévention entreprises extérieures',v:'V3',d:'20 juillet 2026',t:'Plan de prévention',cat:'sec',ic:'🤝',st:'d',desc:'Inspection commune, analyse des interférences, signatures, reconstitution non antidatée des interventions passées et circuit pour toute intervention future.'},
+  {id:'D22',n:'Supports opérationnels de sécurité',v:'V1',d:'10 juillet 2026',t:'Fiches opérationnelles',cat:'sec',ic:'🗂️',st:'d',desc:'Accueil sécurité, fin d’intervention, émargement, remontée d’anomalie, contrôle terrain.'},
+  {id:'D23',n:'Constats terrain 19/05/2026',v:'V2',d:'25 mai 2026',t:'Annexe DUERP',cat:'duerp',ic:'📋',st:'d',desc:'11 constats VT-01 à VT-11 + 8 observations OBS-01 à OBS-08 (KOA-A44 à A61).'},
+  {id:'D24',n:'Plan d’évacuation et sécurité incendie',v:'—',d:'18 nov. 2025',t:'Plan réglementaire',cat:'sec',ic:'🧯',st:'p',desc:'Reçu 26/05/2026. Corrections en cours : francisation, cartouche ERP, BAES, vannes de coupure.'},
+  {id:'D25',n:'Note CERFA / HSE / ERP',v:'V1',d:'13 juillet 2026',t:'Note de cadrage',cat:'reg',ic:'⚖️',st:'d',desc:'Distinction santé-sécurité au travail vs autorisation ERP (Cerfa 13824*04). Points administratifs en attente.'},
+  {id:'D26',n:'Rapports QUALICONSULT Q18 / CT / ERP',v:'Ind. 0',d:'13 avril 2026',t:'Vérification électrique',cat:'sec',ic:'⚡',st:'p',desc:'Pièces présentes. CT492708 : 16 non-conformités. Compte rendu Q18 : 7 observations et conclusion incendie/explosion. RT492708 ERP : 0 observation sur le champ vérifié.'},
 ];
 
 const VALIDATIONS=[
@@ -724,7 +758,8 @@ const PINS=[
   {id:'trampo',lat:43.76781,lng:7.48952,l:'Trampolines',c:'m',e:'🤸',t:'Trampolines & Zone eau',msg:'Filets OK. Différentiel 30mA à tester.',a:'Check-list section D',col:'#F59E0B'},
   {id:'technique',lat:43.76830,lng:7.48873,l:'Zone technique',c:'c',e:'🔧',t:'Zone stockage / Local technique',msg:'KOA-T02 GPL sans cage. KOA-T03 Armoire élec accessible. KOA-T06 Produits dangereux.',a:'KOA-T02 · T03 · T06 — 24-72h',col:'#EF4444'},
   {id:'stockage',lat:43.76804,lng:7.48884,l:'Stockage matériel',c:'s',e:'📦',t:'Zone stockage arrière',msg:'KOA-T01 BAES éteint. Palettes bois à éloigner.',a:'KOA-T01 — 48h',col:'#F97316'},
-  {id:'zoneB',lat:43.76800,lng:7.48860,l:'Zone B — Fermée',c:'closed',e:'🚧',t:'Zone B — Padel/Fitness (FERMÉE)',msg:'Fermée. Permis construire avant 14/06/2026.',a:'PC — John NAISSE',col:'#94A3B8'},
+  {id:'zoneSport',lat:43.76800,lng:7.48860,l:'Zone Sport — Travaux',c:'closed',e:'🚧',t:'Zone Sport (ex-Zone B) — TRAVAUX EN COURS',msg:'Paintball, Fitness, Terrains multisports. Fermée au public jusqu’à réception. Inspection commune et plan de prévention à arrêter avant travaux lorsque des risques d’interférence existent.',a:'KOA-A62 — Direction/Installateur',col:'#94A3B8'},
+  {id:'tyrolienne',lat:43.76786,lng:7.48918,l:'Tyrolienne (ouverte)',c:'m',e:'🛗',t:'Tyrolienne — attraction ouverte',msg:'Ouverte au public. Fiche d’usage + registre de contrôle quotidien (UT8).',a:'KOA-A76 — Loris',col:'#F59E0B'},
 ];
 
 const CHK=[
@@ -779,7 +814,7 @@ const FICHES=[
 // NAVIGATION & UI
 // ═══════════════════════════════════════
 let profile = 'admin';
-const PROFILES={admin:{av:'A',n:'Administrateur',r:'Accès complet'},dir:{av:'JN',n:'John NAISSE',r:'Direction'},ref:{av:'LC',n:'Loris CARDARELLI',r:'Responsable site'}};
+const PROFILES={admin:{av:'A',n:'Administrateur',r:'Accès complet'},dir:{av:'JN',n:'John NAISSE',r:'Direction'},ref:{av:'LC',n:'Loris CARDARELLI',r:'Responsable site'},coord:{av:'LM',n:'Lucrezia MELE DEWITTE',r:'Coordination administrative'}};
 
 function selP(btn,id){document.querySelectorAll('.lp').forEach(b=>b.classList.remove('sel'));btn.classList.add('sel');profile=id;}
 function doLogin(){
@@ -789,7 +824,7 @@ function doLogin(){
   document.getElementById('uav').textContent=p.av;
   document.getElementById('uname').textContent=p.n;
   document.getElementById('urole').textContent=p.r;
-  document.getElementById('pbadge').textContent=(profile==='admin'?'🛡️':profile==='dir'?'👔':'🔧')+' '+p.n;
+  document.getElementById('pbadge').textContent=(profile==='admin'?'🛡️':profile==='dir'?'👔':profile==='ref'?'🔧':'🗂️')+' '+p.n;
   init();
 }
 function go(id,title){
@@ -826,13 +861,14 @@ function buildDash(){
     {v:'5',l:'Critiques',t:'A01+A23+A24+A02+A03',c:'red'},
     {v:'5',l:'En cours',t:'Avant ouverture saison',c:'ora'},
     {v:'2',l:'Clôturées',t:'Réfrigérateur + Produits',c:'grn'},
-    {v:'65%',l:'Conformité',t:'22 actions · 8 UT',c:'gld'},
-    {v:'14',l:'Documents',t:'Bibliothèque chargée',c:'blu'},
-    {v:'1',l:'Bloquant',t:'Q18 QUALICONSULT',c:'pur'},
+    {v:'13',l:'Constats 10/07',t:'3 critiques · 7 significatifs · 3 modérés',c:'gld'},
+    {v:'16+',l:'Documents',t:'Pièces clés indexées',c:'blu'},
+    {v:'16',l:'NC électriques',t:'Preuves de levée attendues',c:'pur'},
   ].map(k=>`<div class="kpi ${k.c}"><div class="kv">${k.v}</div><div class="kl">${k.l}</div><div class="kt">${k.t}</div></div>`).join('');
 
   document.getElementById('dash-alerts').innerHTML=`
-    <div class="alert red"><div class="aic">🔴</div><div><div class="at">Q18 QUALICONSULT manquant — A01 — EN RETARD</div><div class="am">Sans ce rapport, aucune attraction ne peut ouvrir. Relancer immédiatement.</div></div></div>
+    <div class="alert red"><div class="aic">🔴</div><div><div class="at">Q18 QUALICONSULT disponible — 16 NC à solder — A01</div><div class="am">Classer CT492708, RT492708 et Q18 ; obtenir les preuves de levée et programmer le recontrôle.</div></div></div>
+    <div class="alert ora"><div class="aic">🟠</div><div><div class="at">CERFA / accessibilité — instruction non démontrée comme clôturée</div><div class="am">Compléments demandés par la Ville le 08/06/2026. Réunir les versions finales transmises et l’accusé de réception.</div></div></div>
     <div class="alert red"><div class="aic">🔴</div><div><div class="at">Néons noirs snack — A23 — IMMÉDIAT</div><div class="am">Arc électrique + brins chauds + lino = départ de feu. Condamner ou remplacer.</div></div></div>
     <div class="alert red"><div class="aic">🔴</div><div><div class="at">Combustibles sous armoire électrique — A24 — IMMÉDIAT</div><div class="am">Palettes bois à éloigner immédiatement. Nettoyer filtres hotte régulièrement.</div></div></div>
     <div class="alert ora"><div class="aic">🟠</div><div><div class="at">Anomalies Chaise Volante & Carrousel — A02/A03</div><div class="am">PV COIGNOUX 11/02/2026. Budget 5 000 € HT. Avant ouverture.</div></div></div>
@@ -851,8 +887,8 @@ function buildDash(){
 
 function buildDirection(){
   document.getElementById('dir-kpis').innerHTML=[
-    {v:'1',l:'Point bloquant',t:'Q18 QUALICONSULT',c:'red',bdr:'var(--red)'},
-    {v:'65%',l:'Conformité',t:'Objectif 80% avant saison',c:'ora',bdr:'var(--orange)'},
+    {v:'16',l:'NC électriques',t:'Levées et recontrôle à prouver',c:'red',bdr:'var(--red)'},
+    {v:'13',l:'Constats du 10/07',t:'3 critiques · 7 significatifs · 3 modérés',c:'ora',bdr:'var(--orange)'},
     {v:'2',l:'Clôturées',t:'Mars 2026',c:'grn',bdr:'var(--green)'},
   ].map(k=>`<div class="card" style="border-top:3px solid ${k.bdr};padding:14px;"><div style="font-size:26px;font-weight:800;color:${k.bdr};">${k.v}</div><div style="font-size:12px;">${k.l}</div><div style="font-size:10px;color:var(--text3);">${k.t}</div></div>`).join('');
 
@@ -869,7 +905,7 @@ function buildDirection(){
   });
 
   document.getElementById('dir-cal').innerHTML=[
-    {d:'Avant ouverture',t:'Q18 QUALICONSULT',c:'cc'},
+    {d:'Avant saison',t:'Preuves de levée des 16 NC + recontrôle Q18',c:'cc'},
     {d:'Avant embauche',t:'Médecin du travail',c:'cs'},
     {d:'Mai 2026',t:'Exercice évacuation',c:'cm'},
     {d:'14/06/2026',t:'Permis construire Zone B',c:'cm'},
@@ -1158,7 +1194,7 @@ function buildContacts(){
   document.getElementById('contactsgrid').innerHTML=[
     {av:'LC',avc:'var(--gold)',n:'Loris CARDARELLI',r:'Responsable site · B0/H0',i:'📱 06 37 42 81 25<br>✉️ info@koaland.fr'},
     {av:'JN',avc:'var(--blue)',n:'John NAISSE',r:'Gérant SAS PARC KOALAND',i:'✉️ johnnaisse@gmail.com'},
-    {av:'Q',avc:'var(--red)',n:'QUALICONSULT',r:'Rapport Q18 — À RELANCER',i:'<span style="color:var(--red);font-weight:700;">Q18 non reçu — URGENT</span>'},
+    {av:'Q',avc:'var(--orange)',n:'QUALICONSULT',r:'Rapports émis le 13/04/2026',i:'<span style="color:var(--orange);font-weight:700;">Q18 + CT + ERP présents — levées et recontrôle à tracer</span>'},
     {av:'C',avc:'var(--orange)',n:'COIGNOUX & Fils (CEEV)',r:'Contrôle manèges',i:'PV 11/02/2026 · Budget 5 000 € HT'},
   ].map(c=>`<div class="card"><div class="cb" style="display:flex;gap:12px;">
     <div style="width:40px;height:40px;border-radius:50%;background:${c.avc};display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;color:#fff;flex-shrink:0;">${c.av}</div>
