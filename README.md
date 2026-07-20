@@ -1,67 +1,23 @@
-# KOALAND — Portail Pilotage Sécurité 2026
+# Portail Sécurité Koaland — V16
 
-Application web de pilotage sécurité pour SAS Parc KOALAND — Menton.
-Cabinet SECURE — David MUSEUR.
+Version consolidée au 20 juillet 2026, prête à déployer comme site statique.
 
----
+## Déploiement
 
-## Déploiement Vercel (5 minutes)
+Le fichier `index.html` est autonome. Il peut remplacer la version actuellement publiée sur le projet Vercel/GitHub Koaland après validation de la Direction.
 
-### Option 1 — Vercel Drop (le plus rapide, sans code)
+1. Conserver une copie de la version publiée.
+2. Remplacer `index.html` par celui de ce dossier.
+3. Déployer en prévisualisation.
+4. Contrôler les pages Tableau de bord, Alertes, Plan d'action, DUERP, Bibliothèque et Contacts.
+5. Faire valider par John NAISSE ou la personne autorisée avant mise en production.
 
-1. Aller sur https://vercel.com/new
-2. Glisser-déposer le dossier `koaland-app/` directement sur la page
-3. L'URL est générée automatiquement (ex: koaland-securite.vercel.app)
+## Contrôles réalisés
 
-### Option 2 — Via GitHub
+- syntaxe JavaScript valide ;
+- aucune mention active « Q18 manquant » ou « Q18 non reçu » ;
+- KOA-A72 absente du plan d'action actif ;
+- KOA-A71 mentionne l'accès latéral bloqué ;
+- CERFA affiché « en cours / clôture non prouvée » ;
+- profil Lucrezia MELE DEWITTE ajouté.
 
-```bash
-# Dans le dossier koaland-app/
-git init
-git add .
-git commit -m "KOALAND Portail Sécurité 2026 - v1.0"
-git remote add origin https://github.com/VOTRE_COMPTE/koaland-securite.git
-git push -u origin main
-```
-
-Puis sur vercel.com → Import → choisir le repo → Deploy.
-
-**Paramètres Vercel :**
-- Framework : Other (pas de framework)
-- Build Command : (laisser vide)
-- Output Directory : (laisser vide — il prend l'index.html à la racine)
-
----
-
-## Ce que contient l'application
-
-| Page | Description |
-|------|-------------|
-| Tableau de bord | KPIs, résumé actions, pièces bloquantes, intervenants |
-| Plan d'action | 20 actions DUERP — filtres, modification statuts, notes terrain |
-| Pièces manquantes | 6 pièces critiques avec statuts modifiables |
-| Documents | Index 23 documents avec statuts |
-| Zones du parc | Carte des 8 zones (statuts ouvert/restreint/interdit/projet) |
-| Relances & Emails | 7 modèles d'emails pré-remplis (mailto:) |
-
----
-
-## Personnalisation
-
-### Email de Loris
-Ouvrir `index.html` et remplacer `loris@koaland.fr` par le vrai email.
-
-### Mise à jour des statuts
-Loris peut modifier directement les statuts depuis son téléphone.
-Les données sont sauvegardées en localStorage (persistent sur l'appareil).
-
----
-
-## Accès
-
-L'application est accessible sur tout navigateur, mobile et desktop.
-Aucune installation, aucun compte requis.
-
----
-
-*KOALAND Portail Sécurité 2026 — Cabinet SECURE — Mars 2026*
